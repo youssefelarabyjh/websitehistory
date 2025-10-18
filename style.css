@@ -1,0 +1,125 @@
+  body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: url(images/4-3-4\ \(1\).jpg);
+        background-repeat: no-repeat; /* تمنع تكرار الخلفية */
+        background-size: cover;       /* تجعل الصورة تغطي كامل الصفحة */
+        background-position: center;  /* تجعلها في المنتصف */
+        width: 100%;
+        height: auto;
+    }
+
+    section {
+      max-width: 1200px; /* عرض القسم */
+      margin: 50px auto; /* يبعد القسم عن حواف الصفحة */
+      padding: 20px;
+      border-radius: 12px;
+    }
+
+    video {
+    margin-top: 80px;
+    width: 80vw;
+    height: 230px;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+    object-fit: cover;
+    box-shadow: 0 0 40px rgba(255, 200, 0, 0.6);
+    transition: transform 0.5s ease;
+    object-fit: cover;
+    
+    }
+
+    video:hover {
+    transform: scale(1.05);
+  }
+
+
+    nav {
+        width: 100%;
+        background: url("images/images.jfif");
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 20px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000;
+    }
+
+    .logo {
+    font-family: "Times New Roman", serif;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    text-align: center;
+    background: linear-gradient(45deg, #b8860b, #ffd700, #ffcc33, #b8860b);
+    background-size: 200% 200%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: shine 4s linear infinite;
+    text-transform: uppercase;
+    text-shadow: 
+      0 2px 4px rgba(0, 0, 0, 0.6),
+      0 0 15px rgba(255, 215, 0, 0.5);
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 30px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      font-size: 25px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #2b2b2b;
+    }
+
+    .menu-icon {
+      display: none;
+      flex-direction: column;
+      cursor: pointer;
+    }
+
+    .menu-icon span {
+      height: 3px;
+      width: 25px;
+      background: #fff;
+      margin: 3px;
+      border-radius: 2px;
+      transition: 0.3s;
+      padding-right: 10px;
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: url("images/images.jfif");
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        display: none;
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .menu-icon {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 768px) {
+      section {
+        margin: 20px;
+        padding: 10px;
+      }
+    }
